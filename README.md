@@ -1,23 +1,24 @@
+
 <!-- ===================== HEADER ===================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&amp;height=230&amp;color=0:090014,40:240046,75:7B2CBF,100:C77DFF&amp;text=Olaya%20Azzam&amp;fontColor=ffffff&amp;fontSize=58&amp;fontAlignY=43&amp;desc=Junior%20Full%20Stack%20%26%20AI%20Developer&amp;descAlignY=65&amp;descSize=19&amp;animation=fadeIn" width="100%" alt="Olaya Azzam - Junior Full Stack and AI Developer"/>
+![Olaya Azzam](https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:7B2CBF,100:C77DFF&height=230&section=header&text=Olaya%20Azzam&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Junior%20Full%20Stack%20%26%20AI%20Developer&descAlignY=55&descSize=19)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=16&amp;duration=3000&amp;pause=1000&amp;color=C77DFF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+modern+web+applications.;Exploring+Artificial+Intelligence.;Learning+Machine+Learning+%26+Deep+Learning.;Turning+ideas+into+intelligent+solutions." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=700&lines=Building+modern+web+applications.;Exploring+Artificial+Intelligence.;Learning+Machine+Learning+%26+Deep+Learning.;Turning+ideas+into+intelligent+solutions." alt="Typing SVG"/>
 
 <br/>
 
 <a href="https://github.com/Azzam-Olaya">
-<img src="https://img.shields.io/badge/GitHub-Azzam--Olaya-161b22?style=for-the-badge&amp;logo=github&amp;logoColor=C77DFF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Azzam--Olaya-161b22?style=for-the-badge&logo=github&logoColor=C77DFF" alt="GitHub"/>
 </a>
 
 <a href="mailto:azzamolaya02@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-6A0DAD?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-6A0DAD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <a href="https://www.linkedin.com/in/azzam-olaya-7892bb3a0/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 </div>
@@ -51,7 +52,7 @@ I'm passionate about software development and Artificial Intelligence. I enjoy c
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,tensorflow" alt="Python and TensorFlow"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
 <img src="https://img.shields.io/badge/NLP-7B2CBF?style=flat-square" alt="NLP"/>
 <img src="https://img.shields.io/badge/Computer_Vision-9D4EDD?style=flat-square" alt="Computer Vision"/>
 </p>
@@ -156,13 +157,13 @@ My personal portfolio showcasing my background, technical skills and development
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Azzam-Olaya&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true&amp;bg_color=090014&amp;title_color=C77DFF&amp;icon_color=9D4EDD&amp;text_color=E0AAFF" alt="GitHub Statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Azzam-Olaya&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=090014&title_color=C77DFF&icon_color=9D4EDD&text_color=E0AAFF" alt="GitHub Statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azzam-Olaya&amp;layout=compact&amp;theme=midnight-purple&amp;hide_border=true&amp;bg_color=090014&amp;title_color=C77DFF&amp;text_color=E0AAFF" alt="Top Languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azzam-Olaya&layout=compact&theme=midnight-purple&hide_border=true&bg_color=090014&title_color=C77DFF&text_color=E0AAFF" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Azzam-Olaya&amp;theme=midnight-purple&amp;hide_border=true&amp;background=090014&amp;ring=C77DFF&amp;fire=9D4EDD&amp;currStreakLabel=C77DFF" alt="GitHub Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Azzam-Olaya&theme=midnight-purple&hide_border=true&background=090014&ring=C77DFF&fire=9D4EDD&currStreakLabel=C77DFF" alt="GitHub Streak"/>
 
 </div>
 
@@ -174,7 +175,7 @@ My personal portfolio showcasing my background, technical skills and development
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Azzam-Olaya&amp;theme=midnight_purple" width="100%" alt="GitHub Profile Summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Azzam-Olaya&theme=midnight_purple" width="100%" alt="GitHub Profile Summary"/>
 
 </div>
 
@@ -187,15 +188,15 @@ My personal portfolio showcasing my background, technical skills and development
 <div align="center">
 
 <a href="https://github.com/Azzam-Olaya">
-<img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&amp;logo=github&amp;logoColor=C77DFF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=C77DFF" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/azzam-olaya-7892bb3a0/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:azzamolaya02@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-6A0DAD?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-6A0DAD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
@@ -208,6 +209,6 @@ My personal portfolio showcasing my background, technical skills and development
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0:090014,50:7B2CBF,100:C77DFF" width="100%" alt="Purple footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:7B2CBF,100:C77DFF&height=100&section=footer" width="100%" alt="Purple footer"/>
 
 </div>
